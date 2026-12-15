@@ -1,0 +1,16 @@
+{
+  "name": "AnimeBox",
+  "short_name": "AnimeBox",
+  "description": "Free AI-curated Hindi Dubs and Anime streaming app",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090a0f",
+  "theme_color": "#090a0f",
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "256x256",
+      "type": "image/png"
+    }
+  ]
+}
