@@ -1,12 +1,12 @@
 {
-  "background_color": "#ffffff",
+  "background_color": "#000000",
   "dir": "ltr",
   "display": "fullscreen",
   "name": "AnimeBox",
   "orientation": "any",
   "scope": "/",
   "short_name": "AnimeBox",
-  "start_url": "/",
+  "start_url": /AnimeBox/
   "theme_color": "#090a0f",
   "icons": [
     {
