@@ -6,7 +6,7 @@
   "orientation": "any",
   "scope": "/",
   "short_name": "AnimeBox",
-  "start_url": "AnimeBox",
+  "start_url": "https://ahdieh1xu629.github.io/AnimeBox/",
   "theme_color": "#090a0f",
   "icons": [
     {
