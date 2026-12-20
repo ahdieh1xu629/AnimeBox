@@ -2,7 +2,7 @@
   "name": "AnimeBox",
   "short_name": "AnimeBox",
   "description": "Free AI-curated Hindi Dubs and Anime streaming app",
-  "start_url": "/",
+  "start_url": "https://ahdieh1xu629.github.io/AnimeBox/",
   "display": "fullscreen",
   "background_color": "#090a0f",
   "theme_color": "#090a0f",
