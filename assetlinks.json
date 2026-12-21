@@ -1,8 +1,0 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "Display": "fullscreen",
-        "sha256_cert_fingerprints": ["F0:7C:BB:E0:D9:85:06:AC:A3:34:22:77:AB:AB:74:94:F7:71:38:E5:B7:36:B6:15:F3:E7:BC:9C:58:46:A6:40"]
-      }
-    }]
